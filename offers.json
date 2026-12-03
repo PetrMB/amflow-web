@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-22T07:25:45+01:00",
+  "generated": "2026-12-03T12:26:35+01:00",
   "checked": "2026-09-06T19:57:08.593700+00:00",
   "model": "Amflow TL Carbon",
   "size": "L/XL",
@@ -29,10 +29,10 @@
       "name": "e4.bike — Schwäbisch Hall, Německo",
       "url": "https://www.e4.bike/shop/marken/amflow",
       "price": "3 499 €",
-      "status": "preorder",
-      "note": "L/XL se vrátilo do produktového výpisu za 3 499 €. Web uvádí „demnächst verfügbar“ bez konkrétního termínu. Datum informace není uvedeno.",
+      "status": "unknown",
+      "note": "Ve výpisu byly při kontrole zobrazeny pouze TL Carbon S/M jako brzy dostupné. Aktuální stav L/XL vyžaduje ověření.",
       "source": "Veřejný web",
-      "date": "2026-11-18",
+      "date": "2026-12-03",
       "information_date": null
     },
     {
@@ -210,10 +210,10 @@
       "url": "https://www.akumo.cz/amflow_v2117/",
       "price": "—",
       "status": "preorder",
-      "note": "Prodejce očekává příjezd objednaných kol během tohoto týdne. Před předáním žádá potvrzení pokračování objednávky a domluvu odběru. Velikost a konkrétní termín předání je třeba upřesnit.",
+      "note": "Prodejce potvrdil připravené rezervované kolo a byl domluven osobní odběr. Dokončení předání zatím není doloženo.",
       "source": "Zobecněná dostupnost",
-      "date": "2026-11-18",
-      "information_date": "2026-11-18"
+      "date": "2026-12-03",
+      "information_date": "2026-11-24"
     },
     {
       "name": "ekone — Rheinfelden",
@@ -537,9 +537,10 @@
     }
   ],
   "cutoff": "2026-09-01",
-  "last_run": "2026-11-22T07:25:45+01:00",
+  "last_run": "2026-12-03T12:26:35+01:00",
   "run_status": "partial",
   "failed_sources": [
-    "HS Elbe eBikes – detail nabídky"
+    "HS Elbe eBikes – detail nabídky",
+    "Přílohy nových e-mailů – kontrola nedokončena"
   ]
 }
