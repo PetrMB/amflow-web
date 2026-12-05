@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T07:02:42+01:00",
+  "generated": "2026-12-05T19:04:39+01:00",
   "checked": "2026-09-06T19:57:08.593700+00:00",
   "model": "Amflow TL Carbon",
   "size": "L/XL",
@@ -30,9 +30,9 @@
       "url": "https://www.e4.bike/shop/marken/amflow",
       "price": "3 499 €",
       "status": "unknown",
-      "note": "Ve výpisu byly při kontrole zobrazeny pouze TL Carbon S/M jako brzy dostupné. Aktuální stav L/XL vyžaduje ověření.",
+      "note": "Výpis obsahuje pouze TL Carbon S/M, podle konkrétního záznamu k odběru nebo brzy dostupné. L/XL ve výpisu není; jeho stav není potvrzen.",
       "source": "Veřejný web",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "information_date": null
     },
     {
@@ -50,9 +50,9 @@
       "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/amflow-tl-carbon-800wh-dj-avinox-lagernd-2034745784/",
       "price": "3 500 €",
       "status": "candidate",
-      "note": "Inzerát upravený 10. listopadu stále uvádí „Lagernd“ v titulku. Popis uvádí velikost L/XL. Titulek se stejným tvrzením je doložen už v srpnu, aktuální volný prodejný kus není ověřený.",
+      "note": "Inzerát upravený 30. listopadu stále uvádí „Lagernd“ v titulku a velikost L/XL. Stejné tvrzení je doložené už v srpnu; obnovení inzerátu nepotvrzuje nový volný prodejný kus.",
       "source": "Veřejný web",
-      "date": "2026-11-11",
+      "date": "2026-12-05",
       "information_date": "2026-08-19"
     },
     {
@@ -337,13 +337,13 @@
     },
     {
       "name": "Bike-Life",
-      "url": "https://www.bike-life.cz/elektrokola/amflow",
-      "price": "—",
+      "url": "https://www.bike-life.cz/items.dhtml?brand=amflow&categorySN=elektrokola-celoodpruzena&order=price-asc",
+      "price": "96 690 Kč",
       "status": "unknown",
-      "note": "Původně sledovaný obchod. Stav z 25. srpna je zastaralý; vyžaduje novou kontrolu.",
-      "source": "Původní hlídač",
-      "date": "2026-08-25",
-      "information_date": "2026-08-25"
+      "note": "Výpis nabízí TL Carbon S/M a L/XL s termínem na dotaz. Nedatované tvrzení, volný prodejný L/XL není potvrzený.",
+      "source": "Veřejný web",
+      "date": "2026-12-05",
+      "information_date": null
     },
     {
       "name": "Cyklo Kyjovský",
@@ -537,10 +537,10 @@
     }
   ],
   "cutoff": "2026-09-01",
-  "last_run": "2026-12-05T07:02:42+01:00",
+  "last_run": "2026-12-05T19:04:39+01:00",
   "run_status": "partial",
   "failed_sources": [
     "HS Elbe eBikes – detail nabídky",
-    "Přílohy nových e-mailů – kontrola nedokončena"
+    "ekolo.cz – detail nabídky"
   ]
 }
