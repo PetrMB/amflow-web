@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T19:04:39+01:00",
+  "generated": "2026-12-06T07:01:56+01:00",
   "checked": "2026-09-06T19:57:08.593700+00:00",
   "model": "Amflow TL Carbon",
   "size": "L/XL",
@@ -80,9 +80,9 @@
       "url": "https://ekolo.cz/amflow-tl-carbon",
       "price": "96 690 Kč",
       "status": "preorder",
-      "note": "L i XL předobjednávka. Není doložené skladem.",
+      "note": "Detail rozlišuje S/M skladem 1 kus a L/XL pouze předobjednávka. Nedatované tvrzení; volný prodejný L/XL není doložený.",
       "source": "Veřejný web",
-      "date": "2026-09-06",
+      "date": "2026-12-06",
       "information_date": null
     },
     {
@@ -537,10 +537,9 @@
     }
   ],
   "cutoff": "2026-09-01",
-  "last_run": "2026-12-05T19:04:39+01:00",
+  "last_run": "2026-12-06T07:01:56+01:00",
   "run_status": "partial",
   "failed_sources": [
-    "HS Elbe eBikes – detail nabídky",
-    "ekolo.cz – detail nabídky"
+    "HS Elbe eBikes – detail nabídky"
   ]
 }
