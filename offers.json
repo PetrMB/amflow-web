@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T19:03:18+01:00",
+  "generated": "2026-12-15T21:14:50+01:00",
   "checked": "2026-09-06T19:57:08.593700+00:00",
   "model": "Amflow TL Carbon",
   "size": "L/XL",
@@ -10,10 +10,10 @@
       "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/amflow-tl-carbon-805316830/",
       "price": "3 500 €",
       "status": "preorder",
-      "note": "Inzerát aktualizovaný 29. září: L/XL pouze na objednávku, orientačně přibližně dva měsíce. Začátek října se týká S/M. Osobní odběr; volný prodejný L/XL nepotvrzen.",
+      "note": "Aktuální text inzerátu uvádí, že kolo není skladem a doporučuje objednávku. Dřívější orientační dvouměsíční termín už text neobsahuje. Volný prodejný L/XL nepotvrzen.",
       "source": "Veřejný web",
-      "date": "2026-10-28",
-      "information_date": "2026-09-29"
+      "date": "2026-12-15",
+      "information_date": null
     },
     {
       "name": "Goisern Bikeworld — Bad Goisern, Rakousko",
@@ -30,9 +30,9 @@
       "url": "https://www.e4.bike/shop/marken/amflow",
       "price": "3 499 €",
       "status": "unknown",
-      "note": "Výpis obsahuje pouze TL Carbon S/M, podle konkrétního záznamu k odběru nebo brzy dostupné. L/XL ve výpisu není; jeho stav není potvrzen.",
+      "note": "L/XL je ve výpisu uvedené jako brzy dostupné (demnächst verfügbar); okamžitý odběr se týká S/M. Nedatovaný web nepotvrzuje volný prodejný L/XL.",
       "source": "Veřejný web",
-      "date": "2026-12-05",
+      "date": "2026-12-15",
       "information_date": null
     },
     {
@@ -547,7 +547,7 @@
     }
   ],
   "cutoff": "2026-09-01",
-  "last_run": "2026-12-13T19:03:18+01:00",
+  "last_run": "2026-12-15T21:14:50+01:00",
   "run_status": "partial",
   "failed_sources": [
     "HS Elbe eBikes – detail nabídky"
